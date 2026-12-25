@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fahri DS — Junior Network Engineer | Personal Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Fahri Djulika Saputra (Fahri DS), Junior Network Engineer. Connecting Networks, Building Reliable Infrastructure."
+  />
+  <meta property="og:title" content="Fahri DS — Junior Network Engineer" />
+  <meta
+    property="og:description"
+    content="Connecting Networks, Building Reliable Infrastructure. Portfolio showcasing networking projects, ISP internship experience, and technical skills."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip to main content for keyboard accessibility -->
+  <a href="#home" class="skip-link" data-i18n="skipLink">Skip to main content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#home" class="nav-logo" aria-label="Fahri DS Home">
+        <span class="logo-mark" aria-hidden="true">F</span>
+        <span class="logo-text">Fahri Djulika Saputra<span class="accent"></span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#education" class="nav-link" data-section="education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <!-- Language Switcher (EN / ID) -->
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle Dark / Light Mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Hamburger -->
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="hero-bg-watermark" aria-hidden="true">NETWORK ENGINEER</div>
+      <div class="container hero-grid">
+        <!-- Left Column: Top Display Name + CTA, Bottom Intro -->
+        <div class="hero-left reveal">
+          <div class="hero-left-top">
+            <h1 class="hero-display">
+              <span class="hero-im" data-i18n="hero.im">I'M</span>
+              <span class="hero-name">FAHRI</span>
+            </h1>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary btn-pill" data-i18n="hero.ctaProjects">
+                View Projects
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-left-bottom">
+            <p class="hero-summary" data-i18n="hero.summary">
+              Hello, I'm Fahri Djulika Saputra, a Junior Network Engineer focused on routing, switching, MikroTik RouterOS, Linux servers, and ISP field operations.
+            </p>
+          </div>
+        </div>
+
+        <!-- Center Column: Borderless Portrait -->
+        <div class="hero-visual reveal">
+          <div class="hero-photo-wrap">
+            <img
+              src="fahri-foto.png"
+              alt="Fahri Djulika Saputra"
+              class="hero-photo"
+            />
+          </div>
+        </div>
+
+        <!-- Right Column: Top Tagline + Connect, Bottom Stacked Role -->
+        <div class="hero-right reveal">
+          <div class="hero-right-top">
+            <p class="hero-tagline" data-i18n="hero.tagline">
+              Connecting Networks, Building Reliable Infrastructure.
+            </p>
+            <div class="hero-social-row">
+              <a
+                href="https://www.linkedin.com/in/fahri-djulika-saputra-117668397/"
+                class="hero-social-btn"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect width="4" height="12" x="2" y="9"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+              <a
+                href="mailto:fahridjuliia335@gmail.com"
+                class="hero-social-btn"
+                aria-label="Gmail"
+                title="Gmail"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </a>
+              <a
+                href="#contact"
+                class="btn btn-secondary btn-pill btn-sm"
+                data-i18n="hero.ctaContact"
+              >
+                Contact Me
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-right-bottom">
+            <p class="hero-role-stack" aria-label="Junior Network Engineer">
+              <span>JUNIOR</span>
+              <span>NETWORK</span>
+              <span class="accent">ENGINEER</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="about.eyebrow">01 / Profile</span>
+          <h2 class="section-title" data-i18n="about.title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-main reveal">
+            <div class="about-terminal-bar">
+              <div class="terminal-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="terminal-cmd">fahri@net-lab:~$ whoami</span>
+              <span class="about-live-pill">
+                <span class="live-dot" aria-hidden="true"></span>
+                <span data-i18n="about.statusPill">Junior Network Engineer</span>
+              </span>
+            </div>
+
+            <div class="about-copy">
+              <p data-i18n="about.p1">
+                I am Fahri Djulika Saputra (Fahri DS), an aspiring Junior Network Engineer currently studying Computer and Telecommunications Network Engineering (TJKT) at SMKN 1 Kademangan. My interest in networking started from understanding how devices communicate reliably across local and wide area networks.
+              </p>
+              <p data-i18n="about.p2">
+                Through an industry internship (PKL) at an Internet Service Provider, PT. Trisula Media Data, I gained direct field exposure to customer network installations, fiber optic cabling, router setup, and connection troubleshooting.
+              </p>
+              <p data-i18n="about.p3">
+                Alongside field work, I actively practice routing, switching, MikroTik RouterOS, and Linux server administration in virtualized lab environments, with a long-term goal of contributing to reliable network operations (NOC) and infrastructure engineering teams.
+              </p>
+            </div>
+
+            <div class="about-focus-strip">
+              <span class="focus-label" data-i18n="about.focusLabel">Core Focus</span>
+              <div class="focus-chips">
+                <span class="focus-chip">Routing &amp; Switching</span>
+                <span class="focus-chip">MikroTik RouterOS</span>
+                <span class="focus-chip">Linux Server</span>
+                <span class="focus-chip">ISP Field Operations</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="card highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div class="highlight-body">
+                <span class="highlight-label" data-i18n="about.h1Label">Current Stage</span>
+                <h3 class="highlight-title" data-i18n="about.h1Title">SMKN 1 Kademangan (TJKT)</h3>
+                <p class="highlight-desc" data-i18n="about.h1Desc">Vocational focus on computer networking, telecommunications, and system fundamentals.</p>
+              </div>
+            </div>
+
+            <div class="card highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                </svg>
+              </div>
+              <div class="highlight-body">
+                <span class="highlight-label" data-i18n="about.h2Label">Industry Practice</span>
+                <h3 class="highlight-title" data-i18n="about.h2Title">ISP Field Internship</h3>
+                <p class="highlight-desc" data-i18n="about.h2Desc">~6 months hands-on installation, maintenance, and troubleshooting at PT. Trisula Media Data.</p>
+              </div>
+            </div>
+
+            <div class="card highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                </svg>
+              </div>
+              <div class="highlight-body">
+                <span class="highlight-label" data-i18n="about.h3Label">Next Planned Step</span>
+                <h3 class="highlight-title" data-i18n="about.h3Title">Planned S1 Study (2027–2029)</h3>
+                <p class="highlight-desc" data-i18n="about.h3Desc">Planning to pursue a Bachelor's degree at Universitas Negeri Malang after vocational graduation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TECHNICAL SKILLS -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="skills.eyebrow">02 / Capabilities</span>
+          <h2 class="section-title" data-i18n="skills.title">Technical Skills</h2>
+          <p class="section-subtitle" data-i18n="skills.subtitle">
+            Core areas studied and practiced through vocational coursework, virtual labs, and ISP internship tasks.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Networking Fundamentals -->
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="6" height="6" rx="1"></rect>
+                <rect x="16" y="2" width="6" height="6" rx="1"></rect>
+                <rect x="9" y="16" width="6" height="6" rx="1"></rect>
+                <path d="M5 8v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8M12 13v3"></path>
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="skills.cat1">Networking Fundamentals</h3>
+            <ul class="skill-list">
+              <li><span>IP Addressing &amp; Subnetting</span><span class="skill-tag" data-i18n="skills.tagPracticed">Practiced</span></li>
+              <li><span>Routing &amp; Switching</span><span class="skill-tag" data-i18n="skills.tagPracticed">Practiced</span></li>
+              <li><span>OSI Model &amp; TCP/IP</span><span class="skill-tag" data-i18n="skills.tagStudied">Studied</span></li>
+              <li><span>VLAN</span><span class="skill-tag" data-i18n="skills.tagPracticed">Practiced</span></li>
+              <li><span>DNS &amp; DHCP</span><span class="skill-tag" data-i18n="skills.tagPracticed">Practiced</span></li>
+            </ul>
+          </article>
+
+          <!-- Network Operations -->
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="skills.cat2">Network Operations</h3>
+            <ul class="skill-list">
+              <li><span>Network Troubleshooting</span><span class="skill-tag" data-i18n="skills.tagPracticed">Practiced</span></li>
+              <li><span>Network Monitoring</span><span class="skill-tag" data-i18n="skills.tagFamiliar">Familiar with</span></li>
+              <li><span>Bandwidth Monitoring</span><span class="skill-tag" data-i18n="skills.tagPracticed">Practiced</span></li>
+              <li><span>SNMP</span><span class="skill-tag" data-i18n="skills.tagStudied">Studied</span></li>
+              <li><span>Technical Reporting</span><span class="skill-tag" data-i18n="skills.tagPracticed">Practiced</span></li>
+            </ul>
+          </article>
+
+          <!-- Infrastructure & Security -->
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="skills.cat3">Infrastructure &amp; Security</h3>
+            <ul class="skill-list">
+              <li><span>MikroTik</span><span class="skill-tag" data-i18n="skills.tagPracticed">Practiced</span></li>
+              <li><span>Linux Server</span><span class="skill-tag" data-i18n="skills.tagPracticed">Practiced</span></li>
+              <li><span>Firewall</span><span class="skill-tag" data-i18n="skills.tagPracticed">Practiced</span></li>
+              <li><span>Network Topology Design</span><span class="skill-tag" data-i18n="skills.tagPracticed">Practiced</span></li>
+              <li><span>Basic Scripting</span><span class="skill-tag" data-i18n="skills.tagFamiliar">Familiar with</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TOOLS & TECHNOLOGIES -->
+    <section id="tools" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="tools.eyebrow">03 / Stack</span>
+          <h2 class="section-title" data-i18n="tools.title">Tools &amp; Technologies</h2>
+          <p class="section-subtitle" data-i18n="tools.subtitle">
+            Software, operating systems, and platforms used across lab environments and network administration practice.
+          </p>
+        </div>
+
+        <div class="tools-bento">
+          <!-- 1. Networking & Simulation (7 cols) -->
+          <article class="card tool-group tool-bento-net reveal">
+            <div class="tool-card-head">
+              <span class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="6" height="6" rx="1"></rect>
+                  <rect x="16" y="2" width="6" height="6" rx="1"></rect>
+                  <rect x="9" y="16" width="6" height="6" rx="1"></rect>
+                  <path d="M5 8v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8M12 13v3"></path>
+                </svg>
+              </span>
+              <div>
+                <h3 class="tool-group-title" data-i18n="tools.g1">Networking &amp; Simulation</h3>
+                <p class="tool-group-desc" data-i18n="tools.g1Desc">Topology design, CLI routing, and router administration</p>
+              </div>
+            </div>
+            <div class="tool-tiles tool-tiles-2">
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>Cisco Packet Tracer</span></div>
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>Cisco IOS / CLI</span></div>
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>MikroTik RouterOS / Winbox</span></div>
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>SSH</span></div>
+            </div>
+          </article>
+
+          <!-- 2. Monitoring & Packet Analysis (5 cols) -->
+          <article class="card tool-group tool-bento-mon reveal">
+            <div class="tool-card-head">
+              <span class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                </svg>
+              </span>
+              <div>
+                <h3 class="tool-group-title" data-i18n="tools.g2">Monitoring &amp; Packet Analysis</h3>
+                <p class="tool-group-desc" data-i18n="tools.g2Desc">Visibility, uptime checks, and traffic inspection</p>
+              </div>
+            </div>
+            <div class="tool-tiles">
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>Zabbix</span></div>
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>Wireshark</span></div>
+            </div>
+          </article>
+
+          <!-- 3. Systems & Virtualization (8 cols) -->
+          <article class="card tool-group tool-bento-sys reveal">
+            <div class="tool-card-head">
+              <span class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect>
+                  <rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect>
+                  <line x1="6" x2="6.01" y1="6" y2="6"></line>
+                  <line x1="6" x2="6.01" y1="18" y2="18"></line>
+                </svg>
+              </span>
+              <div>
+                <h3 class="tool-group-title" data-i18n="tools.g3">Systems &amp; Virtualization</h3>
+                <p class="tool-group-desc" data-i18n="tools.g3Desc">Server OS, hypervisors, virtual labs, and containers</p>
+              </div>
+            </div>
+            <div class="tool-tiles tool-tiles-3">
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>Ubuntu Server</span></div>
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>Debian Linux</span></div>
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>Windows Server</span></div>
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>VirtualBox</span></div>
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>Proxmox</span></div>
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>Docker</span></div>
+            </div>
+          </article>
+
+          <!-- 4. Scripting & Web (4 cols) -->
+          <article class="card tool-group tool-bento-dev reveal">
+            <div class="tool-card-head">
+              <span class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <div>
+                <h3 class="tool-group-title" data-i18n="tools.g4">Scripting &amp; Web</h3>
+                <p class="tool-group-desc" data-i18n="tools.g4Desc">Basic automation &amp; web prototyping</p>
+              </div>
+            </div>
+            <div class="tool-tiles">
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>Python</span></div>
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>PHP</span></div>
+              <div class="tool-tile"><span class="tile-dot" aria-hidden="true"></span><span>JavaScript</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FEATURED PROJECTS -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="projects.eyebrow">04 / Selected Labs</span>
+          <h2 class="section-title" data-i18n="projects.title">Featured Projects</h2>
+          <p class="section-subtitle" data-i18n="projects.subtitle">
+            Core networking and server deployment labs practiced to build practical infrastructure skills.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-category" data-i18n="projects.p1Cat">Switching &amp; Routing</span>
+              <span class="project-status" data-i18n="projects.statusLab">Lab Practice</span>
+            </div>
+            <h3 class="project-title" data-i18n="projects.p1Title">VLAN &amp; Inter-VLAN Routing</h3>
+            <p class="project-desc" data-i18n="projects.p1Desc">
+              Segmented local network traffic into isolated broadcast domains and configured inter-VLAN communication using router sub-interfaces and Layer 3 switching.
+            </p>
+            <div class="project-details">
+              <h4 class="details-heading" data-i18n="projects.practicedHeading">Competencies Practiced</h4>
+              <ul class="tag-list">
+                <li>VLAN Configuration</li>
+                <li>Access Port</li>
+                <li>Trunk Port</li>
+                <li>Router-on-a-Stick</li>
+                <li>Layer 3 Switch / SVI</li>
+                <li>Inter-VLAN Routing</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <span class="tech-stack">Cisco Packet Tracer · Cisco IOS</span>
+              <span class="doc-note" data-i18n="projects.docPending">Documentation pending</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-category" data-i18n="projects.p2Cat">Router Administration</span>
+              <span class="project-status" data-i18n="projects.statusLab">Lab Practice</span>
+            </div>
+            <h3 class="project-title" data-i18n="projects.p2Title">MikroTik RouterOS Configuration</h3>
+            <p class="project-desc" data-i18n="projects.p2Desc">
+              Configured gateway routing, dynamic client addressing, NAT, firewall filtering, and bandwidth shaping for multi-client network scenarios.
+            </p>
+            <div class="project-details">
+              <h4 class="details-heading" data-i18n="projects.featuresHeading">Features Practiced</h4>
+              <ul class="tag-list">
+                <li>IP Address</li>
+                <li>IP Route</li>
+                <li>DHCP Server</li>
+                <li>NAT / Masquerade</li>
+                <li>Firewall Filter</li>
+                <li>Simple Queue</li>
+                <li>Bandwidth Management</li>
+                <li>Hotspot</li>
+                <li>Static Routing</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <span class="tech-stack">MikroTik RouterOS · Winbox</span>
+              <span class="doc-note" data-i18n="projects.docPending">Documentation pending</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-category" data-i18n="projects.p3Cat">Linux &amp; Virtualization</span>
+              <span class="project-status" data-i18n="projects.statusLab">Lab Practice</span>
+            </div>
+            <h3 class="project-title" data-i18n="projects.p3Title">DHCP &amp; DNS Server Deployment</h3>
+            <p class="project-desc" data-i18n="projects.p3Desc">
+              Deployed and tested internal DHCP and DNS services inside virtual machines and lightweight LXC containers on Linux virtualization hosts.
+            </p>
+            <div class="project-details">
+              <h4 class="details-heading" data-i18n="projects.envHeading">Practice Environment</h4>
+              <ul class="tag-list">
+                <li>Ubuntu Server</li>
+                <li>Debian Linux</li>
+                <li>Proxmox</li>
+                <li>Virtual Machine</li>
+                <li>LXC Container</li>
+                <li>DHCP Server</li>
+                <li>DNS Server</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <span class="tech-stack">Ubuntu · Debian · Proxmox</span>
+              <span class="doc-note" data-i18n="projects.docPending">Documentation pending</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECT ARCHIVE -->
+    <section id="archive" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="archive.eyebrow">05 / Archive</span>
+          <h2 class="section-title" data-i18n="archive.title">Project Archive</h2>
+          <p class="section-subtitle" data-i18n="archive.subtitle">
+            Additional labs, administration exercises, and exploratory builds.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter project archive by category">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="archive.filterAll">All</button>
+          <button type="button" class="filter-btn" data-filter="networking" data-i18n="archive.filterNet">Networking</button>
+          <button type="button" class="filter-btn" data-filter="systems" data-i18n="archive.filterSys">Systems &amp; Linux</button>
+          <button type="button" class="filter-btn" data-filter="monitoring" data-i18n="archive.filterMon">Monitoring &amp; Security</button>
+          <button type="button" class="filter-btn" data-filter="web" data-i18n="archive.filterWeb">Web / Other</button>
+        </div>
+
+        <div class="archive-grid" id="archive-grid">
+          <article class="card archive-item reveal" data-category="networking">
+            <span class="archive-cat" data-i18n="archive.catNet">Networking</span>
+            <h3>Network Topology Design</h3>
+            <p data-i18n="archive.a1">Designing structured LAN and ISP distribution topologies using Cisco Packet Tracer.</p>
+          </article>
+          <article class="card archive-item reveal" data-category="networking">
+            <span class="archive-cat" data-i18n="archive.catNet">Networking</span>
+            <h3>MikroTik RouterOS Practice</h3>
+            <p data-i18n="archive.a2">Hands-on routing, queue management, and gateway configuration exercises.</p>
+          </article>
+          <article class="card archive-item reveal" data-category="systems">
+            <span class="archive-cat" data-i18n="archive.catSys">Systems &amp; Linux</span>
+            <h3>DHCP &amp; DNS Server Setup</h3>
+            <p data-i18n="archive.a3">Configuring local name resolution and automated IP lease allocation on Linux.</p>
+          </article>
+          <article class="card archive-item reveal" data-category="systems">
+            <span class="archive-cat" data-i18n="archive.catSys">Systems &amp; Linux</span>
+            <h3>Linux Server Administration</h3>
+            <p data-i18n="archive.a4">Managing Ubuntu Server and Debian Linux services, SSH access, and system packages.</p>
+          </article>
+          <article class="card archive-item reveal" data-category="monitoring">
+            <span class="archive-cat" data-i18n="archive.catMon">Monitoring &amp; Security</span>
+            <h3>Network Monitoring with Zabbix</h3>
+            <p data-i18n="archive.a5">Exploring host availability, SNMP polling, and bandwidth visibility with Zabbix.</p>
+          </article>
+          <article class="card archive-item reveal" data-category="monitoring">
+            <span class="archive-cat" data-i18n="archive.catMon">Monitoring &amp; Security</span>
+            <h3>Packet Analysis with Wireshark</h3>
+            <p data-i18n="archive.a6">Capturing and inspecting network packets to understand protocol behavior.</p>
+          </article>
+          <article class="card archive-item reveal" data-category="systems">
+            <span class="archive-cat" data-i18n="archive.catSys">Systems &amp; Linux</span>
+            <h3>Virtual Network Lab using VirtualBox</h3>
+            <p data-i18n="archive.a7">Building isolated multi-VM testbeds for client-server and routing simulations.</p>
+          </article>
+          <article class="card archive-item reveal" data-category="monitoring">
+            <span class="archive-cat" data-i18n="archive.catMon">Monitoring &amp; Security</span>
+            <h3>Firewall &amp; Network Security Configuration</h3>
+            <p data-i18n="archive.a8">Practicing basic traffic filtering rules and access control policies.</p>
+          </article>
+          <article class="card archive-item reveal" data-category="systems">
+            <span class="archive-cat" data-i18n="archive.catSys">Systems &amp; Linux</span>
+            <h3>Docker Server</h3>
+            <p data-i18n="archive.a9">Running containerized services and experimenting with lightweight server deployments.</p>
+          </article>
+          <article class="card archive-item reveal" data-category="web">
+            <span class="archive-cat" data-i18n="archive.catWeb">Web / Other</span>
+            <h3>Website Development using Vibe Coding</h3>
+            <p data-i18n="archive.a10">Building personal web prototypes using HTML, CSS, JavaScript, and AI-assisted workflows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LEARNING JOURNEY -->
+    <section id="journey" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="journey.eyebrow">06 / Progression</span>
+          <h2 class="section-title" data-i18n="journey.title">Learning Journey</h2>
+          <p class="section-subtitle" data-i18n="journey.subtitle">
+            Structured progression from foundational networking concepts to infrastructure operations.
+          </p>
+        </div>
+
+        <ol class="journey-grid">
+          <li class="card journey-card reveal">
+            <div class="journey-head">
+              <div class="journey-title-wrap">
+                <span class="journey-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" x2="22" y1="12" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="project-category" data-i18n="journey.s1Tag">Stage 01 · Foundation</span>
+                  <h3 class="project-title" data-i18n="journey.s1Title">Networking Fundamentals</h3>
+                </div>
+              </div>
+              <span class="journey-num">01</span>
+            </div>
+            <p class="project-desc" data-i18n="journey.s1Desc">OSI Model, TCP/IP suite, IP addressing, subnetting, and core protocols (DNS, DHCP).</p>
+            <div class="journey-topics">
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>OSI Model</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>TCP/IP</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>Subnetting</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>DNS &amp; DHCP</span>
+            </div>
+          </li>
+
+          <li class="card journey-card reveal">
+            <div class="journey-head">
+              <div class="journey-title-wrap">
+                <span class="journey-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="6" height="6" rx="1"></rect>
+                    <rect x="16" y="2" width="6" height="6" rx="1"></rect>
+                    <rect x="9" y="16" width="6" height="6" rx="1"></rect>
+                    <path d="M5 8v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8M12 13v3"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="project-category" data-i18n="journey.s2Tag">Stage 02 · Switching</span>
+                  <h3 class="project-title" data-i18n="journey.s2Title">Routing &amp; Switching</h3>
+                </div>
+              </div>
+              <span class="journey-num">02</span>
+            </div>
+            <p class="project-desc" data-i18n="journey.s2Desc">VLAN segmentation, trunking, Router-on-a-Stick, SVI, and static routing in Packet Tracer.</p>
+            <div class="journey-topics">
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>VLAN</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>Trunking</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>Router-on-a-Stick</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>SVI</span>
+            </div>
+          </li>
+
+          <li class="card journey-card reveal">
+            <div class="journey-head">
+              <div class="journey-title-wrap">
+                <span class="journey-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="project-category" data-i18n="journey.s3Tag">Stage 03 · Routing</span>
+                  <h3 class="project-title" data-i18n="journey.s3Title">MikroTik</h3>
+                </div>
+              </div>
+              <span class="journey-num">03</span>
+            </div>
+            <p class="project-desc" data-i18n="journey.s3Desc">RouterOS administration via Winbox, NAT, firewall filters, Simple Queue, and Hotspot setup.</p>
+            <div class="journey-topics">
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>RouterOS</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>Winbox</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>NAT &amp; Firewall</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>Simple Queue</span>
+            </div>
+          </li>
+
+          <li class="card journey-card reveal">
+            <div class="journey-head">
+              <div class="journey-title-wrap">
+                <span class="journey-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="4 17 10 11 4 5"></polyline>
+                    <line x1="12" x2="20" y1="19" y2="19"></line>
+                  </svg>
+                </span>
+                <div>
+                  <span class="project-category" data-i18n="journey.s4Tag">Stage 04 · Systems</span>
+                  <h3 class="project-title" data-i18n="journey.s4Title">Linux Server</h3>
+                </div>
+              </div>
+              <span class="journey-num">04</span>
+            </div>
+            <p class="project-desc" data-i18n="journey.s4Desc">Ubuntu &amp; Debian server setup, SSH administration, and deploying DHCP/DNS in VMs and LXC.</p>
+            <div class="journey-topics">
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>Ubuntu</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>Debian</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>SSH</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>LXC &amp; VM</span>
+            </div>
+          </li>
+
+          <li class="card journey-card reveal">
+            <div class="journey-head">
+              <div class="journey-title-wrap">
+                <span class="journey-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="project-category" data-i18n="journey.s5Tag">Stage 05 · Visibility</span>
+                  <h3 class="project-title" data-i18n="journey.s5Title">Network Monitoring</h3>
+                </div>
+              </div>
+              <span class="journey-num">05</span>
+            </div>
+            <p class="project-desc" data-i18n="journey.s5Desc">Observing traffic and device health using Zabbix, SNMP concepts, and Wireshark packet inspection.</p>
+            <div class="journey-topics">
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>Zabbix</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>SNMP</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>Wireshark</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>Traffic Analysis</span>
+            </div>
+          </li>
+
+          <li class="card journey-card reveal">
+            <div class="journey-head">
+              <div class="journey-title-wrap">
+                <span class="journey-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect>
+                    <rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect>
+                    <line x1="6" x2="6.01" y1="6" y2="6"></line>
+                    <line x1="6" x2="6.01" y1="18" y2="18"></line>
+                  </svg>
+                </span>
+                <div>
+                  <span class="project-category" data-i18n="journey.s6Tag">Stage 06 · Operations</span>
+                  <h3 class="project-title" data-i18n="journey.s6Title">Network Infrastructure</h3>
+                </div>
+              </div>
+              <span class="journey-num">06</span>
+            </div>
+            <p class="project-desc" data-i18n="journey.s6Desc">Virtualization with Proxmox and VirtualBox, Docker containers, and ISP field installation practice.</p>
+            <div class="journey-topics">
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>Proxmox</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>VirtualBox</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>Docker</span>
+              <span class="journey-topic"><span class="tile-dot" aria-hidden="true"></span>ISP Field</span>
+            </div>
+          </li>
+
+          <li class="card journey-card journey-future-card reveal">
+            <div class="journey-future-head">
+              <div class="journey-future-title-wrap">
+                <span class="future-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                  </svg>
+                </span>
+                <div>
+                  <span class="project-category" data-i18n="journey.s7Tag">Next Horizon</span>
+                  <h3 class="project-title" data-i18n="journey.s7Title">Future Learning Goals</h3>
+                </div>
+              </div>
+              <span class="journey-num journey-num-accent">07</span>
+            </div>
+
+            <p class="project-desc journey-future-desc" data-i18n="journey.s7Desc">
+              Preparing for MTCNA and CCNA certifications, deeper automation scripting, and university studies.
+            </p>
+
+            <div class="future-tracks">
+              <div class="future-track">
+                <div class="track-top">
+                  <span class="track-code">MTCNA</span>
+                  <span class="track-status" data-i18n="journey.tStatusGoal">Goal</span>
+                </div>
+                <p class="track-desc" data-i18n="journey.t1Desc">MikroTik Certified Network Associate</p>
+              </div>
+
+              <div class="future-track">
+                <div class="track-top">
+                  <span class="track-code">CCNA</span>
+                  <span class="track-status" data-i18n="journey.tStatusGoal">Goal</span>
+                </div>
+                <p class="track-desc" data-i18n="journey.t2Desc">Cisco Certified Network Associate</p>
+              </div>
+
+              <div class="future-track">
+                <div class="track-top">
+                  <span class="track-code" data-i18n="journey.t3Code">Automation &amp; S1</span>
+                  <span class="track-status" data-i18n="journey.tStatusPlanned">Planned</span>
+                </div>
+                <p class="track-desc" data-i18n="journey.t3Desc">Network scripting &amp; planned S1 study (2027–2029)</p>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 8. EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="edu.eyebrow">07 / Academic</span>
+          <h2 class="section-title" data-i18n="edu.title">Education</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="card edu-card reveal">
+            <div class="edu-top">
+              <span class="badge badge-current" data-i18n="edu.vocationalBadge">Vocational High School</span>
+            </div>
+            <h3>SMKN 1 Kademangan</h3>
+            <p class="edu-program" data-i18n="edu.smkMajor">Major: Teknik Jaringan Komputer dan Telekomunikasi (TJKT)</p>
+            <p class="edu-note" data-i18n="edu.smkNote">
+              Focused on computer networking, telecommunications infrastructure, routing &amp; switching, and server administration.
+            </p>
+          </article>
+
+          <article class="card edu-card edu-planned reveal">
+            <div class="edu-top">
+              <span class="badge badge-planned" data-i18n="edu.plannedBadge">Planned · 2027–2029</span>
+            </div>
+            <h3>Universitas Negeri Malang</h3>
+            <p class="edu-program" data-i18n="edu.umProgram">
+              S1 — Sistem Informatika (Official program name to be confirmed)
+            </p>
+            <p class="edu-note" data-i18n="edu.umNote">
+              Planned higher education track following vocational school; not yet started.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 & 10. CONTACT & DOWNLOAD CV -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-cv-grid">
+          <!-- Contact -->
+          <div class="card contact-card reveal">
+            <span class="section-eyebrow" data-i18n="contact.eyebrow">10 / Connect</span>
+            <h2 class="section-title" data-i18n="contact.title">Contact</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              Open to Junior Network Engineer, NOC, and IT Infrastructure opportunities. Reach out directly via LinkedIn or Gmail.
+            </p>
+
+            <div class="contact-links">
+              <a
+                href="https://www.linkedin.com/in/fahri-djulika-saputra-117668397/"
+                class="contact-link-card"
+                aria-label="LinkedIn profile (URL placeholder)"
+                data-placeholder-link="true"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect width="4" height="12" x="2" y="9"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-channel">LinkedIn</span>
+                  <span class="contact-value" data-i18n="contact.linkedinPlaceholder">Profile URL to be added</span>
+                </div>
+              </a>
+
+              <a
+                href="mailto:fahridjuliia335@gmail.com"
+                class="contact-link-card"
+                aria-label="Gmail address (placeholder)"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-channel">Gmail</span>
+                  <span class="contact-value" data-i18n="contact.gmailPlaceholder">Email address to be added</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Download CV -->
+          <div class="card cv-card reveal" id="download-cv">
+            <span class="section-eyebrow" data-i18n="cv.eyebrow">11 / Resume</span>
+            <h2 class="section-title" data-i18n="cv.title">Download CV</h2>
+            <p class="cv-desc" data-i18n="cv.desc">
+              Bilingual PDF resumes (English &amp; Indonesian) are currently being prepared and will be available for download here soon.
+            </p>
+
+            <div class="cv-status-box">
+              <span class="badge badge-planned" data-i18n="cv.statusBadge">CV Coming Soon</span>
+              <div class="cv-buttons">
+                <button type="button" class="btn btn-disabled" disabled aria-disabled="true" data-i18n="cv.btnEn">
+                  Download CV (EN · PDF)
+                </button>
+                <button type="button" class="btn btn-disabled" disabled aria-disabled="true" data-i18n="cv.btnId">
+                  Download CV (ID · PDF)
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 13. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">Fahri Djulika Saputra <span class="accent"></span></span>
+        <p class="footer-tagline" data-i18n="hero.tagline">Connecting Networks, Building Reliable Infrastructure.</p>
+      </div>
+      <div class="footer-meta">
+        <p>&copy; 2026 Fahri Djulika Saputra. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
